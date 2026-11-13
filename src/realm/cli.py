@@ -9,6 +9,8 @@ from .engine import Engine
 from .router import CommandRouter
 
 
+import utils.transport
+import utils.session
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="REALM local-first playable prototype")
     parser.add_argument("--db", type=Path, default=Path("realm.sqlite3"), help="SQLite file for this isolated world")
